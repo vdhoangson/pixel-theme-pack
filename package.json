@@ -1,0 +1,66 @@
+{
+  "name": "pixel-night-arcade",
+  "displayName": "Pixel Night Arcade",
+  "description": "A retro pixel-inspired VS Code theme with CRT contrast and arcade neon accents.",
+  "version": "0.0.1",
+  "publisher": "vdhoangson",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vdhoangson/pixel-night-arcade.git"
+  },
+  "homepage": "https://github.com/vdhoangson/pixel-night-arcade",
+  "bugs": {
+    "url": "https://github.com/vdhoangson/pixel-night-arcade/issues"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "pixel",
+    "retro",
+    "arcade",
+    "8-bit",
+    "crt"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pixel Night Arcade",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pixel-night-arcade-color-theme.json"
+      },
+      {
+        "label": "Pixel Handheld Moss",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pixel-handheld-moss-color-theme.json"
+      },
+      {
+        "label": "Pixel Famicom Punch",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pixel-famicom-punch-color-theme.json"
+      },
+      {
+        "label": "Pixel Sunrise Cart",
+        "uiTheme": "vs",
+        "path": "./themes/pixel-sunrise-cart-color-theme.json"
+      },
+      {
+        "label": "Pixel Game Boy Color",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pixel-game-boy-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "pixel-quest-icons",
+        "label": "Pixel Quest Icons",
+        "path": "./icons/pixel-quest-icon-theme.json"
+      }
+    ]
+  }
+}
